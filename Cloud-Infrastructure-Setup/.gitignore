@@ -1,0 +1,16 @@
+# Compiled Java class files
+*.class
+
+# IDE folders
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
